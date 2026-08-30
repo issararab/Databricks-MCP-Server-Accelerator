@@ -1,0 +1,13 @@
+# Mirror of [project.dependencies] in pyproject.toml (the authoritative list),
+# plus uv itself: Databricks Apps pip-installs this file, and app.yaml then
+# starts the server with `uv run`, which installs from pyproject.toml.
+uv
+fastapi>=0.115.12
+mcp[cli]>=1.14.0
+uvicorn>=0.34.2
+databricks-sdk>=0.60.0
+pydantic>=2
+fastmcp>=2.12.5
+slack-bolt>=1.21.0
+slack-sdk>=3.33.0
+matplotlib>=3.9.0

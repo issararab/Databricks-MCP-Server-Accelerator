@@ -1,0 +1,8 @@
+command: ["uv", "run", "custom-mcp-server"]
+env:
+  - name: GENIE_SPACE_ID
+    valueFrom: genie-space
+  - name: SLACK_BOT_TOKEN
+    valueFrom: slack-bot-token
+  - name: SLACK_APP_TOKEN
+    valueFrom: slack-app-token

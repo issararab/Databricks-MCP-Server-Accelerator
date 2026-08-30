@@ -1,0 +1,75 @@
+<svg width="980" height="440" viewBox="0 0 980 440" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="High-level architecture: AI assistants and Slack users connect to the Databricks App, which hosts the FastMCP server and Slack bot; both query a Genie Space backed by a SQL Warehouse and Unity Catalog.">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 Z" fill="#94A3B8"/>
+    </marker>
+    <linearGradient id="appEdge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F25B41"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+
+  <!-- canvas -->
+  <rect x="1" y="1" width="978" height="438" rx="18" fill="#0F172A" stroke="#1E293B" stroke-width="2"/>
+
+  <!-- caption -->
+  <text x="42" y="48" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2.5" fill="#64748B">MCP SERVER ACCELERATOR · HIGH-LEVEL ARCHITECTURE</text>
+
+  <!-- ================= Clients ================= -->
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect x="42" y="120" width="196" height="78" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+    <text x="140" y="153" font-size="15" font-weight="700" fill="#E2E8F0" text-anchor="middle">AI assistants</text>
+    <text x="140" y="175" font-size="12" fill="#94A3B8" text-anchor="middle">MCP clients · AI Playground</text>
+
+    <rect x="42" y="268" width="196" height="78" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+    <text x="140" y="301" font-size="15" font-weight="700" fill="#E2E8F0" text-anchor="middle">Slack users</text>
+    <text x="140" y="323" font-size="12" fill="#94A3B8" text-anchor="middle">/askgenie · DMs · mentions</text>
+  </g>
+
+  <!-- ================= Databricks App ================= -->
+  <rect x="326" y="76" width="300" height="316" rx="14" fill="#111F38" stroke="url(#appEdge)" stroke-width="1.8"/>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="476" y="106" font-size="16" font-weight="700" fill="#F8FAFC" text-anchor="middle">Databricks App <tspan font-size="12" font-weight="400" fill="#64748B">(this repo)</tspan></text>
+
+    <rect x="350" y="124" width="252" height="104" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+    <text x="476" y="152" font-size="15" font-weight="700" fill="#E2E8F0" text-anchor="middle">FastMCP server</text>
+    <text x="476" y="174" font-size="12" fill="#94A3B8" text-anchor="middle">/mcp · streamable HTTP</text>
+    <text x="476" y="196" font-size="11.5" fill="#5EEAD4" text-anchor="middle">health · get_current_user · ask_genie</text>
+
+    <rect x="350" y="256" width="252" height="104" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+    <text x="476" y="284" font-size="15" font-weight="700" fill="#E2E8F0" text-anchor="middle">Slack bot</text>
+    <text x="476" y="306" font-size="12" fill="#94A3B8" text-anchor="middle">Bolt · Socket Mode</text>
+    <text x="476" y="328" font-size="11.5" fill="#5EEAD4" text-anchor="middle">Block Kit answers · auto charts</text>
+  </g>
+
+  <!-- ================= Databricks workspace ================= -->
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <rect x="716" y="124" width="222" height="86" rx="10" fill="#1E293B" stroke="#B45309" stroke-width="1.5"/>
+    <text x="827" y="158" font-size="15" font-weight="700" fill="#E2E8F0" text-anchor="middle">Genie Space</text>
+    <text x="827" y="180" font-size="12" fill="#94A3B8" text-anchor="middle">natural-language data Q&amp;A</text>
+
+    <rect x="716" y="286" width="222" height="86" rx="10" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+    <text x="827" y="320" font-size="15" font-weight="700" fill="#E2E8F0" text-anchor="middle">SQL Warehouse</text>
+    <text x="827" y="342" font-size="12" fill="#94A3B8" text-anchor="middle">Unity Catalog tables</text>
+  </g>
+
+  <!-- ================= Flows ================= -->
+  <g stroke="#64748B" stroke-width="2" fill="none">
+    <line x1="240" y1="159" x2="344" y2="171" marker-end="url(#arr)"/>
+    <line x1="240" y1="293" x2="344" y2="293" marker-end="url(#arr)"/>
+    <line x1="344" y1="323" x2="240" y2="323" marker-end="url(#arr)"/>
+    <line x1="604" y1="170" x2="710" y2="164" marker-end="url(#arr)"/>
+    <path d="M604 300 C 662 300, 678 244, 708 202" marker-end="url(#arr)"/>
+    <line x1="827" y1="212" x2="827" y2="280" marker-end="url(#arr)"/>
+  </g>
+
+  <!-- flow labels -->
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8" text-anchor="middle">
+    <text x="292" y="148">MCP over HTTP</text>
+    <text x="292" y="284">questions</text>
+    <text x="292" y="341">answers + charts</text>
+    <text x="657" y="148">Conversations API</text>
+    <text x="672" y="268">Conversations API</text>
+    <text x="874" y="250">SQL queries</text>
+  </g>
+</svg>

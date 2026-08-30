@@ -1,0 +1,106 @@
+<svg width="580" height="180" viewBox="0 0 580 180" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MCP Server Accelerator">
+  <!--
+    MCP Server Accelerator emblem, v2.
+    Left: depth-lit lakehouse brick stack (data platform).
+    Center: MCP connector.
+    Right: agent node constellation with orbit ring.
+    Original artwork inspired by, not copying, the Databricks and MCP marks.
+  -->
+  <defs>
+    <linearGradient id="brickTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF7A5C"/>
+      <stop offset="1" stop-color="#E8331F"/>
+    </linearGradient>
+    <linearGradient id="brickMid" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F25B41"/>
+      <stop offset="1" stop-color="#C22713"/>
+    </linearGradient>
+    <linearGradient id="brickLow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D8452D"/>
+      <stop offset="1" stop-color="#9E1F0E"/>
+    </linearGradient>
+    <linearGradient id="node" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F25B41"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="accentLine" x1="323" y1="0" x2="536" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F25B41"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <radialGradient id="glowWarm" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F25B41" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#F25B41" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCool" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2DD4BF" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="1.1"/>
+    </filter>
+  </defs>
+
+  <!-- ambient glows -->
+  <ellipse cx="72" cy="92" rx="80" ry="66" fill="url(#glowWarm)"/>
+  <ellipse cx="228" cy="88" rx="76" ry="64" fill="url(#glowCool)"/>
+
+  <!-- ===== Brick stack (data platform) ===== -->
+  <g>
+    <!-- back shadow layer for depth -->
+    <path d="M74 36 L132 56 L74 76 L16 56 Z" fill="#7A160A" opacity="0.35" transform="translate(3.5 4)" filter="url(#soft)"/>
+    <path d="M74 64 L132 84 L74 104 L16 84 Z" fill="#7A160A" opacity="0.35" transform="translate(3.5 4)" filter="url(#soft)"/>
+    <path d="M74 92 L132 112 L74 132 L16 112 Z" fill="#7A160A" opacity="0.35" transform="translate(3.5 4)" filter="url(#soft)"/>
+    <!-- bricks -->
+    <path d="M74 36 L132 56 L74 76 L16 56 Z"  fill="url(#brickTop)"/>
+    <path d="M74 64 L132 84 L74 104 L16 84 Z" fill="url(#brickMid)"/>
+    <path d="M74 92 L132 112 L74 132 L16 112 Z" fill="url(#brickLow)"/>
+    <!-- specular edge highlights -->
+    <path d="M74 36 L132 56 L74 76" stroke="#FFD9CE" stroke-width="1.4" stroke-linejoin="round" opacity="0.75" fill="none"/>
+    <path d="M74 64 L132 84 L74 104" stroke="#FFB9A6" stroke-width="1.2" stroke-linejoin="round" opacity="0.5" fill="none"/>
+    <path d="M74 92 L132 112 L74 132" stroke="#FF9C82" stroke-width="1" stroke-linejoin="round" opacity="0.35" fill="none"/>
+  </g>
+
+  <!-- ===== MCP connector ===== -->
+  <g stroke="#8B95A7" stroke-linecap="round" fill="none">
+    <line x1="138" y1="84" x2="160" y2="84" stroke-width="3"/>
+    <circle cx="169" cy="84" r="7" stroke-width="3"/>
+    <line x1="178" y1="84" x2="196" y2="84" stroke-width="3"/>
+    <line x1="169" y1="70" x2="169" y2="63" stroke-width="2.4"/>
+    <line x1="169" y1="98" x2="169" y2="105" stroke-width="2.4"/>
+  </g>
+
+  <!-- ===== Agent constellation ===== -->
+  <!-- orbit ring -->
+  <ellipse cx="234" cy="84" rx="52" ry="46" stroke="url(#node)" stroke-width="1.3" stroke-dasharray="3 6" opacity="0.65" fill="none"/>
+  <!-- links -->
+  <g stroke="url(#node)" stroke-width="2.6" stroke-linecap="round" fill="none">
+    <line x1="212" y1="84" x2="258" y2="46"/>
+    <line x1="212" y1="84" x2="266" y2="84"/>
+    <line x1="212" y1="84" x2="258" y2="122"/>
+    <line x1="264" y1="50" x2="270" y2="80" opacity="0.45"/>
+    <line x1="270" y1="88" x2="264" y2="118" opacity="0.45"/>
+  </g>
+  <!-- hub -->
+  <circle cx="204" cy="84" r="13.5" fill="url(#node)"/>
+  <circle cx="204" cy="84" r="5" fill="#EFFFFB" opacity="0.9"/>
+  <!-- satellite nodes -->
+  <circle cx="264" cy="42"  r="8.5" fill="none" stroke="url(#node)" stroke-width="3"/>
+  <circle cx="274" cy="84"  r="8.5" fill="none" stroke="url(#node)" stroke-width="3"/>
+  <circle cx="264" cy="126" r="8.5" fill="none" stroke="url(#node)" stroke-width="3"/>
+  <!-- sparks -->
+  <circle cx="232" cy="36" r="2.2" fill="#2DD4BF" opacity="0.8"/>
+  <circle cx="286" cy="60" r="1.8" fill="#2563EB" opacity="0.7"/>
+  <circle cx="236" cy="132" r="1.8" fill="#2DD4BF" opacity="0.6"/>
+
+  <!-- ===== Wordmark ===== -->
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="322" y="82" font-size="34" font-weight="700" letter-spacing="0.5" fill="#8B95A7">MCP Server</text>
+    <text x="323" y="116" font-size="23" font-weight="600" letter-spacing="6.5" fill="url(#accent)">ACCELERATOR</text>
+  </g>
+  <!-- underline flourish -->
+  <line x1="323" y1="130" x2="536" y2="130" stroke="url(#accentLine)" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+</svg>
