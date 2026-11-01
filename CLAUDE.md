@@ -1,4 +1,4 @@
-# Claude.md: MCP Server Accelerator
+# CLAUDE.md: MCP Server Accelerator
 
 This file provides context about this project for AI assistants like Claude.
 

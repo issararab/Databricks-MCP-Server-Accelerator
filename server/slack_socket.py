@@ -7,7 +7,7 @@ as Block Kit (server/slack_formatter.py), and uploading an auto-generated
 chart (server/chart_builder.py).
 
 The integration is optional: without SLACK_BOT_TOKEN and SLACK_APP_TOKEN the
-module logs a notice and does nothing (Claude.md rule 12).
+module logs a notice and does nothing (CLAUDE.md rule 12).
 """
 
 import os

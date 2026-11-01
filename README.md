@@ -110,7 +110,7 @@ Full wiki index: **[docs/](docs/README.md)**, organized as Understand → Set up
 | [Teams design & roadmap](docs/teams-integration.md) | Why Teams ≠ Slack, integration options, phased plan |
 | [Adding tools](docs/adding-tools.md) | Tool development guide and conventions |
 
-AI assistants working on this codebase: see [Claude.md](Claude.md).
+AI assistants working on this codebase: see [CLAUDE.md](CLAUDE.md).
 
 ## Development
 

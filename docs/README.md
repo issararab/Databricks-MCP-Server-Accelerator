@@ -41,5 +41,5 @@ repo? Read in order: **Understand → Set up → Deploy → Integrate**.
 ---
 
 For AI assistants working on this codebase, the authoritative context file is
-[Claude.md](../Claude.md) at the repo root. Deployment is guided by the
+[CLAUDE.md](../CLAUDE.md) at the repo root. Deployment is guided by the
 Claude Code skill in [.claude/skills/deploy-accelerator/](../.claude/skills/deploy-accelerator/SKILL.md).

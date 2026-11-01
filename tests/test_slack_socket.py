@@ -189,7 +189,7 @@ class TestBootSocketModeOnce:
 
         monkeypatch.setattr(slack_socket, "create_slack_app", _fail)
 
-        # The server must survive a Slack failure (Claude.md rule 12).
+        # The server must survive a Slack failure (CLAUDE.md rule 12).
         slack_socket.boot_socket_mode_once()
 
         assert "Slack integration disabled" in capsys.readouterr().out

@@ -78,7 +78,7 @@ Two layers enforce them:
 
 ## Repo-specific rules (interact with these standards)
 
-- **No network or auth work at import time** (Claude.md rule 12): lazy
+- **No network or auth work at import time** (CLAUDE.md rule 12): lazy
   clients, structured error dicts from tools.
 - **DRY**: shared logic goes in a common module, e.g. `genie_client` is the
   single Genie integration point; never duplicate it.

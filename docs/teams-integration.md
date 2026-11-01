@@ -146,7 +146,7 @@ exercise:
 - **Streamable HTTP, stateless**: the only MCP transport Copilot Studio
   accepts.
 - **Optional integrations degrade gracefully**: a future Teams component
-  follows the same rule (Claude.md rule 12).
+  follows the same rule (CLAUDE.md rule 12).
 
 ## References
 
