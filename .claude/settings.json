@@ -1,0 +1,18 @@
+{
+    "hooks":  {
+                  "PostToolUse":  [
+                                      {
+                                          "matcher":  "Write|Edit",
+                                          "hooks":  [
+                                                        {
+                                                            "type":  "command",
+                                                            "command":  "payload=$(cat); f=$(printf \"%s\" \"$payload\" | grep -o \"\\\"file_path\\\":\\\"[^\\\"]*\\\"\" | head -1 | tr \"\\\\\\\\\" \"/\"); case \"$f\" in *app.yaml*|*pyproject.toml*|*requirements.txt*|*/server/*) printf \"%s\" \"{\\\"hookSpecificOutput\\\":{\\\"hookEventName\\\":\\\"PostToolUse\\\",\\\"additionalContext\\\":\\\"A deployment-affecting file changed. Check whether .claude/skills/deploy-accelerator/SKILL.md needs a matching update (env var names, secret keys, resource bindings, dependencies, deploy or verification steps) and update it in the same commit or PR if so.\\\"}}\";; esac",
+                                                            "shell":  "bash",
+                                                            "timeout":  10,
+                                                            "statusMessage":  "Checking deploy-skill sync"
+                                                        }
+                                                    ]
+                                      }
+                                  ]
+              }
+}
