@@ -39,6 +39,7 @@ docs/               # Documentation wiki (architecture, setup, deployment, testi
 assets/             # Logo and architecture diagram (SVG)
 static/             # Landing page served at /
 .claude/            # Claude Code deploy skill + skill-sync hook
+.github/workflows/  # CI: ruff format/lint + pytest on every push and PR
 pyproject.toml      # Dependencies (authoritative), build config, CLI command
 requirements.txt    # Mirror of pyproject dependencies + uv (for Databricks Apps)
 app.yaml            # Databricks Apps deployment config (secrets via valueFrom)
