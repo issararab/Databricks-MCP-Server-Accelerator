@@ -2,6 +2,8 @@
 
 <img src="assets/logo.svg" alt="MCP Server Accelerator" width="400"/>
 
+[![CI](https://github.com/issararab/Databricks-MCP-Server-Accelerator/actions/workflows/ci.yml/badge.svg)](https://github.com/issararab/Databricks-MCP-Server-Accelerator/actions/workflows/ci.yml)
+
 **A production-ready accelerator for building MCP servers on Databricks Apps:<br/>expose any Databricks capability as tools for AI agents.**
 
 [Quickstart](#quickstart) · [Architecture](#architecture) · [Configuration](#configuration) · [Deployment](#deployment) · [Documentation](#documentation)
@@ -93,6 +95,7 @@ scripts/dev/       # Local server, remote OAuth testing, token generation
 tests/             # Integration tests (auto-cover every registered tool)
 docs/              # Documentation (architecture, setup, deployment, testing)
 .claude/           # Claude Code deploy skill + skill-sync hook
+.github/workflows/ # CI: ruff format/lint + pytest on every push and PR
 app.yaml           # Databricks Apps runtime config (secrets via valueFrom)
 ```
 
@@ -119,3 +122,5 @@ uv run ruff format .        # format
 uv run ruff check .         # lint
 uv run pytest tests/        # integration tests
 ```
+
+CI ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) runs the same three checks on every push and pull request.
